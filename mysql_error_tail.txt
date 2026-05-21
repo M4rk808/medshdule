@@ -1,0 +1,120 @@
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Page [page id: space=0, page number=10] log sequence number 869666 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Page [page id: space=0, page number=428] log sequence number 877692 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Page [page id: space=0, page number=12] log sequence number 946891 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Page [page id: space=0, page number=307] log sequence number 946629 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Page [page id: space=0, page number=302] log sequence number 946608 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Page [page id: space=0, page number=303] log sequence number 943519 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Page [page id: space=0, page number=304] log sequence number 943600 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Page [page id: space=0, page number=308] log sequence number 946748 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\birs_db\cache.ibd' OS error: 203
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-05-11 23:23:34 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``birs_db`.`cache``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-05-11 23:23:34 0 [Warning] InnoDB: Ignoring tablespace for `birs_db`.`cache` because it could not be opened.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\birs_db\cache_locks.ibd' OS error: 203
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-05-11 23:23:34 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``birs_db`.`cache_locks``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-05-11 23:23:34 0 [Warning] InnoDB: Ignoring tablespace for `birs_db`.`cache_locks` because it could not be opened.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\birs_db\failed_jobs.ibd' OS error: 203
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-05-11 23:23:34 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``birs_db`.`failed_jobs``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-05-11 23:23:34 0 [Warning] InnoDB: Ignoring tablespace for `birs_db`.`failed_jobs` because it could not be opened.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\birs_db\job_batches.ibd' OS error: 203
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-05-11 23:23:34 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``birs_db`.`job_batches``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-05-11 23:23:34 0 [Warning] InnoDB: Ignoring tablespace for `birs_db`.`job_batches` because it could not be opened.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\birs_db\jobs.ibd' OS error: 203
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-05-11 23:23:34 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``birs_db`.`jobs``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-05-11 23:23:34 0 [Warning] InnoDB: Ignoring tablespace for `birs_db`.`jobs` because it could not be opened.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\birs_db\migrations.ibd' OS error: 203
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-05-11 23:23:34 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``birs_db`.`migrations``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-05-11 23:23:34 0 [Warning] InnoDB: Ignoring tablespace for `birs_db`.`migrations` because it could not be opened.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\birs_db\password_reset_tokens.ibd' OS error: 203
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-05-11 23:23:34 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``birs_db`.`password_reset_tokens``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-05-11 23:23:34 0 [Warning] InnoDB: Ignoring tablespace for `birs_db`.`password_reset_tokens` because it could not be opened.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\birs_db\sessions.ibd' OS error: 203
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-05-11 23:23:34 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``birs_db`.`sessions``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-05-11 23:23:34 0 [Warning] InnoDB: Ignoring tablespace for `birs_db`.`sessions` because it could not be opened.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\birs_db\user.ibd' OS error: 203
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-05-11 23:23:34 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``birs_db`.`user``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-05-11 23:23:34 0 [Warning] InnoDB: Ignoring tablespace for `birs_db`.`user` because it could not be opened.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\birs_db\users.ibd' OS error: 203
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-05-11 23:23:34 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``birs_db`.`users``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-05-11 23:23:34 0 [Warning] InnoDB: Ignoring tablespace for `birs_db`.`users` because it could not be opened.
+2026-05-11 23:23:34 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Page [page id: space=0, page number=305] log sequence number 946670 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-05-11 23:23:34 0 [Note] InnoDB: Setting file 'C:\xampp\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-05-11 23:23:34 0 [Note] InnoDB: File 'C:\xampp\mysql\data\ibtmp1' size is now 12 MB.
+2026-05-11 23:23:34 0 [Note] InnoDB: Waiting for purge to start
+2026-05-11 23:23:34 1 [ERROR] InnoDB: Page [page id: space=0, page number=9] log sequence number 940522 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 1 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 2 [ERROR] InnoDB: Page [page id: space=51, page number=0] log sequence number 942812 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 2 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 2 [ERROR] InnoDB: Page [page id: space=0, page number=429] log sequence number 1058828 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 2 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 2 [ERROR] InnoDB: Page [page id: space=51, page number=1] log sequence number 942520 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 2 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 0 [Note] InnoDB: 10.4.32 started; log sequence number 320930; transaction id 2306
+2026-05-11 23:23:34 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp\mysql\data\ib_buffer_pool
+2026-05-11 23:23:34 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Page [page id: space=0, page number=243] log sequence number 1167451 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Page [page id: space=0, page number=314] log sequence number 1101846 is in the future! Current system log sequence number 320939.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Your database may be corrupt or you may have copied the InnoDB tablespace but not the InnoDB log files. Please refer to https://mariadb.com/kb/en/library/innodb-recovery-modes/ for information about forcing recovery.
+2026-05-11 23:23:34 0 [Note] Server socket created on IP: '::'.
+2026-05-11 23:23:34 0 [ERROR] InnoDB: Page [page
